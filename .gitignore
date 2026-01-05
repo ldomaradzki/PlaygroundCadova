@@ -1,0 +1,19 @@
+# Xcode
+.DS_Store
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Output files
+*.3mf
+*.stl
+
+# External wiki (separate repo)
+Cadova.wiki/
